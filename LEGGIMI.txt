@@ -1,0 +1,11 @@
+BlueChat 6 Mobile 0.1 — client web BLE per Bluefy
+Compatibile con il server Windows GUI v0.2.1 (20 byte UTF-8).
+Servizio 7e570020-1234-4567-8901-123456789abc
+Caratteristica Write + Notify 7e570021-1234-4567-8901-123456789abc
+
+1. Pubblicare index.html, style.css, app.js, sw.js sullo stesso hosting statico HTTPS autorizzato (es. GitHub Pages su un repository personale, contenente SOLO questi file). Nessun server chat richiesto; non pubblicare dati privati.
+2. Installare Bluefy dall'App Store. Aprire l'URL HTTPS in Bluefy, non Safari. Caricare la pagina una prima volta via Internet (anche 5G). Il PC non deve essere collegato a Internet.
+3. Avviare BlueChat GUI v0.2.1 sul PC, premere Avvia BLE. Chiudere LightBlue/disconnetterlo dall'iPhone. Premere Connetti PC sulla pagina Bluefy, scegliere HP55 o il dispositivo autorizzato. Testare con testi brevi in entrambe le direzioni.
+4. Disattivare Wi-Fi e dati mobili dell'iPhone, lasciare Bluetooth acceso. Testare la conversazione. Se la cache risulta pronta, verificare anche la riapertura della pagina in assenza di Internet. La compatibilita del service worker e della cache con Bluefy non e' verificata: non presumere che la riapertura offline funzioni. In caso contrario tenere la pagina gia caricata aperta durante il test.
+
+La pagina non contiene librerie esterne, analytics, inoltro via 5G, database o salvataggio dei messaggi. Cache solo per i file dell'interfaccia. Il browser e l'hosting possono avere normali registri propri. Il server BLE attuale non e' autenticato: usare esclusivamente messaggi di prova e dispositivi autorizzati, non dati riservati. Nessun Mac necessario. Non testato su iPhone/Bluefy; non ancora chat di gruppo. Il limite di 20 byte deriva dal server Windows e non e' stato aumentato.
